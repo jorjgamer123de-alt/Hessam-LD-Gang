@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HESSAM LD</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    background:#050510;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* بک‌گراند */
+body::before{
+    content:"";
+    position:fixed;
+    inset:-50%;
+    background:
+        radial-gradient(circle,#00ffff33 0%,transparent 25%),
+        radial-gradient(circle,#ff00ff33 0%,transparent 25%),
+        radial-gradient(circle,#00ff8833 0%,transparent 25%);
+    animation:spin 25s linear infinite;
+    z-index:0;
+}
+
+@keyframes spin{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+/* قاب */
+.frame{
+    position:fixed;
+    inset:12px;
+    border:2px solid rgba(0,255,255,.25);
+    border-radius:25px;
+    box-shadow:0 0 25px rgba(0,255,255,.3);
+    pointer-events:none;
+    z-index:5;
+}
+
+/* کانتینر */
+.container{
+    position:relative;
+    z-index:2;
+    max-width:900px;
+    margin:auto;
+    padding:60px 20px;
+    text-align:center;
+}
+
+/* لوگو */
+.logo{
+    font-size:70px;
+    color:#00ffff;
+    text-shadow:0 0 20px #00ffff;
+    margin-bottom:10px;
+}
+
+/* زیرنویس */
+.subtitle{
+    letter-spacing:3px;
+    margin-bottom:40px;
+    opacity:.8;
+}
+
+/* ویدیو */
+.video-card{
+    margin:20px auto;
+    width:min(350px,90%);
+}
+
+.video-card img{
+    width:100%;
+    border-radius:20px;
+    border:2px solid #00ffff;
+    box-shadow:0 0 20px #00ffff;
+    transition:.3s;
+}
+
+.video-card img:hover{
+    transform:scale(1.03);
+}
+
+.video-title{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+/* دکمه ها */
+.buttons{
+    margin-top:40px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+.btn{
+    padding:10px 15px;
+    border:1px solid #00ffff;
+    border-radius:12px;
+    text-decoration:none;
+    color:white;
+    background:rgba(255,255,255,.05);
+    box-shadow:0 0 10px #00ffff;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 25px #00ffff;
+}
+
+/* درباره من */
+.about{
+    margin-top:60px;
+}
+
+.about h2{
+    color:#00ffff;
+    margin-bottom:10px;
+}
+
+/* عکس */
+.photo-section{
+    margin-top:30px;
+}
+
+.photo-section img{
+    width:100%;
+    max-width:700px;
+    border-radius:20px;
+    border:2px solid #00ffff;
+    box-shadow:0 0 20px #00ffff;
+}
+
+/* ذرات */
+.particle{
+    position:fixed;
+    bottom:-50px;
+    font-size:24px;
+    animation:float 10s linear infinite;
+    opacity:.4;
+}
+
+@keyframes float{
+    from{transform:translateY(0);}
+    to{transform:translateY(-110vh);}
+}
+
+/* امضا */
+.signature{
+    position:fixed;
+    bottom:10px;
+    left:15px;
+    font-size:14px;
+    font-weight:600;
+    color:#00ffff;
+    opacity:.75;
+    text-shadow:0 0 6px rgba(0,255,255,.6);
+    letter-spacing:1px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="frame"></div>
+
+<div class="container">
+
+    <div class="logo">HESSAM LD</div>
+    <div class="subtitle">GAMER • STREAMER</div>
+
+    <div class="video-card">
+        <a href="https://www.aparat.com/v/sjj1076?refererRef=channel_page" target="_blank">
+            <img src="hessam.jpg" alt="video">
+        </a>
+        <div class="video-title">▶ یکی از ویدیوهای من</div>
+    </div>
+
+    <div class="buttons">
+        <a href="https://reymit.ir/hessam_ld" class="btn">💰 حمایت مالی</a>
+        <a href="https://www.aparat.com/Hessam_Ld_Live" class="btn">🎥 آپارات</a>
+        <a href="https://rubika.ir/HessamLd" class="btn">📱 روبیکا</a>
+        <a href="https://rubika.ir/HessamLd/BHGEAFDBAFEHCAHE" class="btn">🌙 نایت کرفت</a>
+    </div>
+
+    <div class="about">
+        <h2>درباره من</h2>
+        <p>🎮 استریم هر روز ساعت 2 تا 4 و 8 تا 10</p>
+        <p>📹  ویدیوهای زیاد داخل کانال داریم یه سر بزن</p>
+    </div>
+
+    <div class="photo-section">
+        <img src="1.jpg" alt="photo">
+    </div>
+
+</div>
+
+<!-- ذرات -->
+<div class="particle" style="left:10%">🔥</div>
+<div class="particle" style="left:30%">🎮</div>
+<div class="particle" style="left:50%">👑</div>
+<div class="particle" style="left:70%">⚡</div>
+<div class="particle" style="left:90%">💎</div>
+
+<div class="signature">yasin10</div>
+
+</body>
+</html>
